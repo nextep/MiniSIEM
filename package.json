@@ -1,0 +1,49 @@
+{
+  "name": "minisiem",
+  "version": "1.0.0",
+  "description": "MiniSIEM — Dead-simple security event monitoring for Node.js apps. Fire events, see them in Google Cloud Logging, view them in the built-in Console.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./express": {
+      "import": "./dist/helpers/express.js",
+      "types": "./dist/helpers/express.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev:console": "tsx console/server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage"
+  },
+  "keywords": [
+    "siem",
+    "security",
+    "logging",
+    "gcp",
+    "cloud-logging",
+    "monitoring",
+    "audit"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@google-cloud/logging": "^11.2.1",
+    "@google-cloud/security-center": "^9.3.0",
+    "express": "^5.2.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/express": "4.17.21",
+    "@types/node": "^22.19.7",
+    "@vitest/coverage-v8": "^4.1.5",
+    "tsx": "^4.16.2",
+    "typescript": "^5.6.3",
+    "vitest": "^4.1.5"
+  }
+}

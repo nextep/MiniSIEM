@@ -1,0 +1,12 @@
+node_modules
+.env
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.swo
+package-lock.json
+yarn.lock
+.npmrc
